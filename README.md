@@ -6,7 +6,7 @@ Python pipelines · Multi-agent systems · Content networks · Chiang Mai, Thail
 
 I build fully automated production systems — listing intake to published video, article generation to multi-platform distribution, email to second brain. Everything runs unattended on a VPS.
 
-**Current stack:** Claude Code · Gemini · Groq · DeepSeek · OpenAI · Google Cloud
+**Current stack:** Claude Code · Gemini · Groq · OpenRouter · DeepSeek · OpenAI · Google Cloud
 **MCP integrations:** Supabase · Cloudflare · Linear · Gmail · Google Calendar · Square
 
 ---
