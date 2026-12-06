@@ -1,24 +1,19 @@
-### Jeremy Lamkin — AI automation builder
+# Jeremy Lamkin
 
-Python pipelines · Multi-agent systems · Content networks · Chiang Mai, Thailand
+**Applied AI Engineer | Agent Infrastructure · Automation · Reliability**  
+Chiang Mai, Thailand · Worldwide-remote opportunities
 
----
+I build AI-enabled systems designed for unattended operation: agent execution controls, deterministic output verification, durable recovery, provider routing, and data/API automation. I have operated web software and online businesses for decades; my current engineering focus is keeping LLM-powered workflows reliable, auditable, and economically sustainable.
 
-I build fully automated production systems — listing intake to published video, article generation to multi-platform distribution, email to second brain. Everything runs unattended on a VPS.
+### Start here
 
-**Current stack:** Claude Code · Gemini · Groq · OpenRouter · DeepSeek · OpenAI · Google Cloud
-**MCP integrations:** Supabase · Cloudflare · Linear · Gmail · Google Calendar · Square
+- **[Governator](https://github.com/cousingary/governator)** (Go): policy-bound supervisor for coding agents, with OS-backed containment where supported, execution budgets, validators, and a merge/quarantine gate.
+- **[Assayer](https://github.com/cousingary/assayer)** (Python): deterministic LLM-output verification, traceable verdicts, and a SQLite WAL quarantine outbox built for concurrency and recovery.
+- **[Lazada review schema updater](https://github.com/cousingary/lazada-review-schema-updater)** (Python): marketplace review ingestion and schema publication pipeline for a real e-commerce operation.
+- **[Tarotsmith horoscope engine](https://github.com/cousingary/tarotsmith-horoscopes-demo)** (Python): public architecture mirror of a weekly structured-data-to-LLM-to-WordPress publishing workflow.
 
----
+**Engineering interests:** applied AI · AI agent reliability · developer tooling · automation · data integration · infrastructure
 
-**Featured repos**
+**[Full portfolio and engineering case studies](https://github.com/cousingary/portfolio)** · [LinkedIn](https://www.linkedin.com/in/jlamkin/) · [Email](mailto:contact@jeremylamkin.com)
 
-- [`cookie-pipeline-demo`](https://github.com/cousingary/cookie-pipeline-demo) — photo drop → AI script → TTS → video → WordPress/TikTok/IG/FB/YouTube, fully automated
-- [`tarotsmith-writing-team-demo`](https://github.com/cousingary/tarotsmith-writing-team-demo) — multi-agent AI writing pipeline; live output at tarotsmith.net
-- [`tarotsmith-horoscopes-demo`](https://github.com/cousingary/tarotsmith-horoscopes-demo) — weekly horoscope generation pipeline
-
-**→ [Full profile and project details](https://github.com/cousingary/about-me)**
-
----
-
-*jeremylamkin.com*
+Available for substantive full-time or long-term remote engineering work with employers able to engage someone based in Thailand.
